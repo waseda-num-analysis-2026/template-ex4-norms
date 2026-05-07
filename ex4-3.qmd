@@ -164,7 +164,7 @@ Tasks:
 2. Compute an eigenvector $v_{\max}$ of $A^T A$ for $\lambda_{\max}$, and
    check the stretch ratio $\|Av_{\max}\|_2 / \|v_{\max}\|_2$.
 3. Compare $v_{\max}$ with the best direction found by your random search.
-4. Briefly explain why this direction is called a maximum-stretching direction.
+4. Briefly explain why this direction gives the maximum stretching factor.
 
 ```{python}
 # TODO (optional): eigenvalue / eigenvector analysis for p = 2.
